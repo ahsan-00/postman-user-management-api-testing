@@ -1,0 +1,14 @@
+# Secrets and local environment files
+.env
+.env.*
+*.local
+
+# Postman local files
+*.postman_environment.local.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
